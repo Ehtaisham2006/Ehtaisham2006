@@ -1,183 +1,232 @@
-# Muhammad Ehtaisham Ali
+ <div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:142D4E,100:00D4FF&height=220&section=header&text=Muhammad%20Ehtaisham%20Ali&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=12&descAlignY=58" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:142D4E,100:00C2FF&height=200&section=header&text=Ehtaisham%20Ali&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=14&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:090D18,50:142D4E,100:00C2FF\&height=200\&section=header\&text=Ehtaisham%20Ali\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20Enthusiast\&descSize=14\&descAlignY=60)" width="100%" />
+### Building Digital Experiences & Exploring Intelligent Systems
 
-### Building Software · Exploring AI · Engineering Solutions
-
-**BS Software Engineering Student | UBIT, University of Karachi**
+**BS Software Engineering | UBIT, University of Karachi**
 
 Developer @ **NexoraSolveX** · Full Stack Trainee @ **SMIT**
 
-\<p> \<a href="[https://github.com/Ehtaisham2006](https://github.com/Ehtaisham2006)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a> \<a href="[https://www.linkedin.com/in/muhammad-ehtaisham-ali-b158a7384/](https://www.linkedin.com/in/muhammad-ehtaisham-ali-b158a7384/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a> \<a href="[https://github.com/Ehtaisham2006/Ehtaisham-Ali-Portfolio](https://github.com/Ehtaisham2006/Ehtaisham-Ali-Portfolio)">\<img src="[https://img.shields.io/badge/Portfolio-8957E5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-8957E5?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a> \<a href="mailto\:ehtaishamali2006\@gmail.com">\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a> \</p>
+<a href="https://github.com/Ehtaisham2006"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/muhammad-ehtaisham-ali-b158a7384/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/Ehtaisham2006/Ehtaisham-Ali-Portfolio"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="mailto:ehtaishamali2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hey! I'm **Muhammad Ehtaisham Ali**, a Software Engineering student and Full Stack Developer passionate about building modern web applications and exploring the intersection of software engineering and artificial intelligence.
+I'm **Muhammad Ehtaisham Ali**, a Software Engineering student and Full Stack Developer passionate about building modern web applications and exploring AI-driven technologies.
 
-I enjoy turning ideas into practical applications, developing user-focused solutions, and continuously learning technologies that help solve real-world problems.
-
-- 🎓 Pursuing **BS Software Engineering** at UBIT, University of Karachi.
-- 💼 Working as a **Developer at NexoraSolveX**.
+- 🎓 BS Software Engineering student at UBIT, University of Karachi.
+- 💼 Developer at **NexoraSolveX**.
 - 🚀 Full Stack Development trainee at **Saylani Mass IT Training (SMIT)**.
-- 🌐 Building applications with React, Next.js, TypeScript, Node.js, and modern web technologies.
-- 🤖 Exploring AI-powered applications, Google Gemini API, and intelligent software solutions.
-- 🧭 Currently learning **Forward Deployed Engineering (FDE)**, focusing on connecting software engineering, AI, deployment, and real-world problem solving.
-- 📊 Interested in Data Analytics, automation, and emerging technologies.
+- 🌐 Interested in Full Stack Development, API Engineering and modern web architecture.
+- 🤖 Exploring Artificial Intelligence, Google Gemini API and AI-powered applications.
+- 🧭 Currently learning **Forward Deployed Engineering (FDE)** and its intersection with AI, software engineering and real-world problem solving.
+- 📊 Completed Google Advanced Data Analytics Professional Certificate.
 
-> "Great software is not just about writing code; it's about solving problems that matter."
-
----
-
-## 🧭 Current Learning Journey
-
-\<div align="center">
-
-| Focus Area                      | What I'm Exploring                                       |
-| :------------------------------ | :------------------------------------------------------- |
-| 🚀 Forward Deployed Engineering | AI integration, deployment, customer-focused engineering |
-| 🤖 Artificial Intelligence      | Gemini API, AI-powered applications, RAG concepts        |
-| 🌐 Full Stack Engineering       | Next.js, React, Node.js, NestJS                          |
-| 📊 Data Analytics               | Python, Pandas, NumPy, data visualization                |
-| 🧠 Computer Science             | DSA, OOP, problem solving, software architecture         |
-
-\</div>
+> "I enjoy turning ideas into functional software and continuously learning how technology can solve real-world problems."
 
 ---
 
-## 🛠️ Languages & Technologies
+## 🛠️ Languages & Tools
 
 ### 🌐 Frontend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind)" /> \</p>
+<p align="left">
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="48" /></a>
+<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="48" /></a>
+<a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="48" /></a>
+<a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" /></a>
+<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="48" /></a>
+</p>
 
 ### ⚙️ Backend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs](https://skillicons.dev/icons?i=nodejs,express,nestjs)" /> \</p>
+<p align="left">
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="48" /></a>
+<a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" width="48" /></a>
+<a href="https://nestjs.com/"><img src="https://skillicons.dev/icons?i=nestjs" width="48" /></a>
+</p>
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=cpp,python,java,js,ts](https://skillicons.dev/icons?i=cpp,python,java,js,ts)" />
-\</p>
+<p align="left">
+<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" width="48" /></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="48" /></a>
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="48" /></a>
+<a href="https://www.javascript.com/"><img src="https://skillicons.dev/icons?i=js" width="48" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="48" /></a>
+</p>
 
 ### 🗄️ Database & Backend Services
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase)" />
-\</p>
+<p align="left">
+<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="48" /></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="48" /></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="48" /></a>
+<a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase" width="48" /></a>
+</p>
 
 ### 🤖 AI & Data Analytics
 
-\<p> \<img src="[https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/RAG%20Concepts-10A37F?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/RAG%20Concepts-10A37F?style=for-the-badge\&logo=openai\&logoColor=white)" /> \</p>
+<p align="left">
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG%20Concepts-10A37F?style=for-the-badge&logo=openai&logoColor=white"/>
+</p>
 
 ### 🔧 Tools & Development Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,figma,vite](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,figma,vite)" />
-\</p>
+<p align="left">
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="48"/></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="48"/></a>
+<a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" width="48"/></a>
+<a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" width="48"/></a>
+<a href="https://www.netlify.com/"><img src="https://skillicons.dev/icons?i=netlify" width="48"/></a>
+<a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="48"/></a>
+<a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" width="48"/></a>
+</p>
 
-### 🎨 Animation & UI Libraries
+### ✨ UI, Animation & Libraries
 
-\<p>
-\<img src="[https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge\&logo=framer\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Shadcn%20UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white](https://img.shields.io/badge/Shadcn%20UI-000000?style=for-the-badge\&logo=shadcnui\&logoColor=white)" />
-\</p>
+<p align="left">
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Shadcn%20UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white"/>
+<img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌦️ Weather Application
+<table>
+<tr>
+<td width="50%">
 
-A weather application built with Next.js and Firebase, featuring a modern web interface.
+### 🌦️ Weather App
 
-**Technologies:** `Next.js` `Firebase`
+A modern weather application built with Next.js and Firebase.
 
-\
+<a href="https://weather-app-next-js-lycn-nu.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-00C2FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
+<a href="https://github.com/Ehtaisham2006/Weather-App-Next-JS"><img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github"/></a>
+
+`Next.js` `Firebase`
+
+</td>
+<td width="50%">
 
 ### 🤖 Cognix AI Chatbot
 
-An AI-powered conversational application integrating Google Gemini API with a modern chat interface.
+An AI-powered conversational application integrating Google Gemini API.
 
-**Technologies:** `Next.js` `Google Gemini API` `Tailwind CSS`
+<a href="https://github.com/Ehtaisham2006/MY-CHATBOT"><img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github"/></a>
 
+`Next.js` `Gemini API` `Tailwind CSS`
 
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 🌳 Tree Planting Map
 
-An interactive geospatial web application designed to map, record, and monitor urban tree-planting activities.
+An interactive geospatial application for mapping and monitoring urban tree-planting activities.
 
-**Technologies:** `Next.js` `Leaflet` `Firebase`
+<a href="https://github.com/Ehtaisham2006/TREE-PLANTING-APP"><img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github"/></a>
 
+`Next.js` `Leaflet` `Firebase`
 
+</td>
+<td width="50%">
 
-### 🏢 HCM Lite — Human Capital Management
+### 🏢 HCM Lite
 
-An AI-assisted Human Capital Management system featuring Admin, HR, and Employee workflows, authentication, and database operations.
+An AI-assisted Human Capital Management system with Admin, HR and Employee workflows.
 
-**Technologies:** `Next.js` `Firebase` `Tailwind CSS`
+<a href="https://github.com/Ehtaisham2006/Hackathon-Task"><img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github"/></a>
 
+`Next.js` `Firebase` `Tailwind CSS`
 
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
 ### 💼 Developer Portfolio
 
-My personal portfolio showcasing my development journey, projects, technical skills, and professional background.
+My personal portfolio showcasing my projects, technical skills and development journey.
 
-**Technologies:** `Next.js` `React` `Framer Motion`
+<a href="https://github.com/Ehtaisham2006/Ehtaisham-Ali-Portfolio"><img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github"/></a>
 
+`Next.js` `React` `Framer Motion`
 
-
----
-
-## 🎓 Certifications & Achievements
-
-| Certification                                                       | Issuing Organization    |
-| :------------------------------------------------------------------ | :---------------------- |
-| Google Advanced Data Analytics Professional Certificate (7 Courses) | Google / Coursera       |
-| 1 Million Prompters — AI Prompt Engineering                         | Dubai Future Foundation |
-
-\<div align="center">
-
-\<a href="[https://coursera.org/verify/professional-cert/98RUG2NQFRW5](https://coursera.org/verify/professional-cert/98RUG2NQFRW5)"> \<img src="[https://img.shields.io/badge/Verify%20Google%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Verify%20Google%20Certificate-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" /> \</a>
-
-\</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Analytics
+## 🎓 Certifications
 
-\<div align="center">
+<p>
+<img src="https://img.shields.io/badge/Google-Advanced%20Data%20Analytics-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+</p>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Ehtaisham2006&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=8957E5&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=Ehtaisham2006\&show_icons=true\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=00C2FF\&icon_color=8957E5\&text_color=C9D1D9)" />
+**Google Advanced Data Analytics Professional Certificate**
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ehtaisham2006&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C2FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Ehtaisham2006\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=00C2FF\&text_color=C9D1D9)" />
+- Issued by Google / Coursera
+- Completed 7 courses.
 
-\<img src="[https://streak-stats.demolab.com?user=Ehtaisham2006&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00C2FF&fire=8957E5&currStreakLabel=00C2FF](https://streak-stats.demolab.com?user=Ehtaisham2006\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=00C2FF\&fire=8957E5\&currStreakLabel=00C2FF)" />
+<a href="https://coursera.org/verify/professional-cert/98RUG2NQFRW5">Verify Certificate ↗</a>
 
-\</div>
+<p>
+<img src="https://img.shields.io/badge/Dubai%20Future%20Foundation-1%20Million%20Prompters-8E75B2?style=for-the-badge"/>
+</p>
+
+**1 Million Prompters — AI Prompt Engineering**
+
+Issued by Dubai Future Foundation / Dubai Centre for AI.
 
 ---
 
-## 🤝 Let's Connect
+## 📈 GitHub Statistics
 
-I'm always open to learning, connecting with fellow developers, exploring new opportunities, and collaborating on meaningful software projects.
+<div align="center">
 
-\<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ehtaisham2006&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8957E5&text_color=C9D1D9"/>
 
-### Let's build something meaningful together! 🚀
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ehtaisham2006&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9"/>
 
-\<a href="[https://github.com/Ehtaisham2006](https://github.com/Ehtaisham2006)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />\</a>
-\<a href="[https://www.linkedin.com/in/muhammad-ehtaisham-ali-b158a7384/](https://www.linkedin.com/in/muhammad-ehtaisham-ali-b158a7384/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
-\<a href="mailto\:ehtaishamali2006\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" />\</a>
+<img width="65%" src="https://streak-stats.demolab.com?user=Ehtaisham2006&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D4FF&fire=8957E5&currStreakLabel=00D4FF"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:142D4E&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C2FF,100:142D4E\&height=100\&section=footer)" width="100%" />
+</div>
 
-\</div>
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+### Always learning. Always building. Always improving.
+
+<a href="https://github.com/Ehtaisham2006"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://www.linkedin.com/in/muhammad-ehtaisham-ali-b158a7384/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="mailto:ehtaishamali2006@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:142D4E&height=120&section=footer" width="100%"/>
+
+</div>
