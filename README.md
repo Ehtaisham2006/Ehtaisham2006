@@ -26,7 +26,6 @@ Hey! I'm **Muhammad Ehtaisham Ali**, a Software Engineering student and develope
 - 💼 Developer at **NexoraSolveX**.
 - 🚀 Full Stack Trainee at **SMIT**.
 - 🤖 Interested in AI engineering and intelligent applications.
-- 🧭 Currently exploring **Forward Deployed Engineering (FDE)**.
 - 📊 Google Advanced Data Analytics Professional Certificate holder.
 
 > I enjoy learning new technologies and turning ideas into useful software.
