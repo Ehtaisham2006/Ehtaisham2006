@@ -1,0 +1,97 @@
+<svg width="960" height="390" viewBox="0 0 960 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="55%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#130f2e" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="78%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="960" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.5" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="645" y="62" width="265" height="275" rx="18" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(0.85); }
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .dot { animation: pulse 2s ease-in-out infinite; transform-origin: center; }
+      .floating { animation: float 4.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="388" rx="22" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="1" y="1" width="958" height="388" rx="22" fill="url(#glow1)" />
+  <rect x="1" y="1" width="958" height="388" rx="22" fill="url(#glow2)" />
+
+  <path d="M0 95 H960 M0 195 H960 M0 295 H960 M240 0 V390 M480 0 V390 M720 0 V390" stroke="#94A3B8" stroke-opacity="0.04" stroke-width="1" />
+
+  <rect x="44" y="28" width="40" height="28" rx="8" fill="#00E5FF" fill-opacity="0.16" stroke="#00E5FF" stroke-opacity="0.45" />
+  <text x="64" y="47" text-anchor="middle" fill="#00E5FF" font-size="13" font-weight="700" class="mono">&lt;/&gt;</text>
+  <text x="96" y="47" fill="#94A3B8" font-size="13" class="mono">github.com/Ehtaisham2006</text>
+
+  <rect x="645" y="26" width="265" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.45" />
+  <circle cx="663" cy="40" r="4.5" fill="#10B981" class="dot" />
+  <text x="677" y="44.5" fill="#D1FAE5" font-size="11.5" font-weight="500" class="sans">Open to Internships &amp; Collabs</text>
+
+  <text x="46" y="108" fill="#94A3B8" font-size="11.5" letter-spacing="2.2" font-weight="600" class="mono">BSSE @ UBIT · NEXORASOLVEX</text>
+
+  <text x="44" y="160" fill="#F8FAFC" font-size="48" font-weight="800" class="sans">Ehtaisham Ali</text>
+  <text x="44" y="210" fill="url(#accentText)" font-size="38" font-weight="700" class="serif">Full-Stack Developer.</text>
+
+  <text x="46" y="252" fill="#E2E8F0" font-size="16" font-weight="500" class="mono">Turning ideas into <tspan fill="#00E5FF">scalable software</tspan></text>
+  <text x="46" y="276" fill="#94A3B8" font-size="13" class="sans">Next.js, Node.js, NestJS, MongoDB &amp; PostgreSQL.</text>
+
+  <g transform="translate(46, 298)">
+    <rect x="0" y="0" width="112" height="26" rx="13" fill="#0F172A" stroke="#00E5FF" stroke-opacity="0.4" />
+    <circle cx="14" cy="13" r="3" fill="#00E5FF" />
+    <text x="24" y="17" fill="#E2E8F0" font-size="10.5" font-weight="600" class="mono">FULL STACK</text>
+
+    <rect x="122" y="0" width="108" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.45" />
+    <circle cx="136" cy="13" r="3" fill="#A855F7" />
+    <text x="146" y="17" fill="#E2E8F0" font-size="10.5" font-weight="600" class="mono">DATABASES</text>
+
+    <rect x="240" y="0" width="142" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" />
+    <circle cx="254" cy="13" r="3" fill="#38BDF8" />
+    <text x="264" y="17" fill="#E2E8F0" font-size="10.5" font-weight="600" class="mono">AI ENGINEERING</text>
+
+    <rect x="392" y="0" width="136" height="26" rx="13" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.45" />
+    <circle cx="406" cy="13" r="3" fill="#F59E0B" />
+    <text x="416" y="17" fill="#E2E8F0" font-size="10.5" font-weight="600" class="mono">CYBERSECURITY</text>
+  </g>
+
+  <text x="46" y="356" fill="#64748B" font-size="11" letter-spacing="1.5" class="mono">KARACHI, PAKISTAN · UTC+5</text>
+
+  <g class="floating">
+    <rect x="645" y="62" width="265" height="275" rx="18" fill="#0F172A" stroke="url(#borderGrad)" stroke-width="1.5" />
+    
+    <rect x="645" y="235" width="265" height="102" rx="18" fill="#050816" fill-opacity="0.72" clip-path="url(#cardClip)" />
+    <rect x="660" y="76" width="84" height="22" rx="11" fill="#050816" fill-opacity="0.78" stroke="#10B981" stroke-opacity="0.5" />
+    <circle cx="673" cy="87" r="3.5" fill="#10B981" class="dot" />
+    <text x="683" y="90.5" fill="#ECFDF5" font-size="9.5" font-weight="700" class="mono">BUILDING</text>
+    <text x="662" y="294" fill="#38BDF8" font-size="9.5" letter-spacing="1.4" font-weight="700" class="mono">STUDENT · DEV · LEARNER</text>
+    <text x="662" y="316" fill="#F8FAFC" font-size="14.5" font-weight="700" class="sans">Developer @ NexoraSolveX</text>
+  </g>
+</svg>
